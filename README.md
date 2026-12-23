@@ -10,9 +10,9 @@ Elevator Gave for Stopping Between Floors** — one line of English,
 
 ## The entry
 
-> I'm not stuck; I parked between 7 and 8 so 7B, who mashes Close Door on grandmothers, gets no signal, no exit — just him, my ding, and doors he never shares.
+> I'm not stuck; I parked between 7 and 8 so 7B, who mashes Close Door on grandmas, gets no signal, no exit — just my ding on repeat and doors ignoring him back.
 
-157 characters, one line, no title, no quotation marks around the
+159 characters, one line, no title, no quotation marks around the
 whole line, written from scratch for this bounty.
 
 ## Strategy (why this line)
@@ -30,8 +30,8 @@ elevator voice, a punchline in the back half, and no generic filler.
   on one passenger's button habit; the spot it chose has no doors,
   no signal, and a captive audience of one.
 - **Punchline last:** no signal and no exit set the trap, then the
-  final clause lands it — the doors he never shares are the ones
-  that will not open for him either.
+  revenge mirrors his crime — the ding loops on repeat while the
+  doors ignore him right back.
 - **Nothing generic:** no tiredness, no vague complaint; every
   clause earns its characters.
 

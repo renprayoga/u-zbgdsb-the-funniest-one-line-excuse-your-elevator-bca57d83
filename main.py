@@ -15,8 +15,8 @@ Why this line, in the judge's rubric order:
 3. A specific grudge, not a generic break: this elevator has been
    keeping score on one passenger's button habit.
 4. Punchline in the back half: no signal and no exit set the trap,
-   and the last clause lands the sentence -- the doors he never
-   shares are the ones that will not open for him either.
+   then the revenge mirrors his crime -- the ding he weaponised
+   loops on repeat while the doors ignore him right back.
 5. Nothing generic: no tiredness, no vague complaint; every clause
    is a fact this one machine could recite from memory.
 
@@ -28,8 +28,8 @@ import sys
 
 ENTRY = (
     "I'm not stuck; I parked between 7 and 8 so 7B, who mashes "
-    "Close Door on grandmothers, gets no signal, no exit \u2014 just "
-    "him, my ding, and doors he never shares."
+    "Close Door on grandmas, gets no signal, no exit \u2014 just my "
+    "ding on repeat and doors ignoring him back."
 )
 
 DESTINATION = "/output/entry.txt"
